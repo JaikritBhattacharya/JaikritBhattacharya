@@ -1,69 +1,15 @@
 # Jaikrit Bhattacharya
 
-### Quantitative Finance · Golf Analytics · Applied Data Science
+I studied physics and statistics at Hamilton College. I now work in golf analytics, where I build tools that help coaches and players make better use of the data they already collect. I’ve also built models for comparing funds and stress-testing company cash flows.
 
-I build explainable models and decision tools from messy, multi-source data—financial cash flows, fund data, weather records, sensor telemetry, and environmental time series.
+## Selected projects
 
-My work is organized around three themes:
+| Project | What I built | Try it or read more |
+| --- | --- | --- |
+| Home Course AI | I wanted to know how an unfamiliar course might play before I got there. I built a course map and a Monte Carlo tee-shot tool that compares clubs and aim points. | [Palmer Course demo](https://jaikritbhattacharya.github.io/homecourse-ai-palmer/?hole=3) · [Code and yardage book](https://github.com/JaikritBhattacharya/homecourse-ai-palmer) |
+| Practice Center | An iPhone app for assigning and logging drills. I built it to help coaches see which practice habits are associated with better play. | [App Store](https://apps.apple.com/us/app/practice-center/id6808329318) · [Project notes](https://github.com/JaikritBhattacharya/quantitative-analysis-portfolio/blob/main/docs/practice-center.md) |
+| Private Markets Fund Comparison | A tool for comparing two funds under the same simulated cash-flow and fee assumptions. I added an Excel export so the team could trace the results back to the formulas. | [Project notes and presentation](https://github.com/JaikritBhattacharya/quantitative-analysis-portfolio/blob/main/docs/private-markets.md) |
+| Credit Fundamentals & Analytics | An analysis tool that uses public filings to screen for bankruptcy-related patterns and tests how changes in sales, margins, and payment timing affect cash flow. | [Live app](https://credit-fundamentals-analytics.onrender.com/) · [Project notes](https://github.com/JaikritBhattacharya/quantitative-analysis-portfolio/blob/main/docs/credit-analytics.md) |
+| Mutual Fund Ranking Pipeline | Python code for screening funds, comparing them with peers, and recording why a fund was excluded. Includes a synthetic example and tests. | [Code and example](https://github.com/JaikritBhattacharya/mutual-fund-ranking-pipeline) |
 
-- **Quantitative finance:** ranking, scenario analysis, fees, risk, and investment decision support
-- **Golf analytics:** combining golf-domain knowledge with climate, geospatial, and performance data
-- **Applied data science:** data quality, regression, time-series analysis, forecasting, and visualization
-
-## Featured work
-
-### Quantitative finance
-
-#### [Private Markets Fund Comparison](https://fundperformanceframework.streamlit.app/)
-
-An interactive decision framework for comparing private-market funds using dated cash flows, XIRR, investment multiples, fee analysis, deterministic scenarios, paired Monte Carlo simulation, and formula-linked Excel checks. It focuses on how assumptions about timing, fees, and terminal value change the decision—not on predicting returns.
-
-#### [Credit Fundamentals & Analytics](https://credit-fundamentals-analytics.onrender.com/)
-
-A credit analysis framework that automatically gathers SEC financials, computes peer comparisons, and flags accounting warning signs informed by *The Credit Investor’s Handbook*. Gradient-boosted machine learning identifies bankruptcy-related financial patterns, Shapley analysis explains the drivers, and Monte Carlo simulations test cash flow across 5,000 scenarios per case. Proposed-loan analysis covers repayment, contractual returns, and recovery, with core financial calculations exported to a formula-linked Excel workbook.
-
-Public technology-company training data · Private-company financial uploads
-
-#### [Mutual Fund Ranking Pipeline](https://github.com/JaikritBhattacharya/mutual-fund-ranking-pipeline)
-
-A tested Python engine that screens funds for eligibility, ranks them within peer groups using rolling-return and Sharpe-ratio percentile scores, handles ties, and records why a fund was excluded. The public version uses synthetic data.
-
-### Golf analytics
-
-#### [HomeCourseAI — Geospatial Signals & Spatial Validation](docs/homecourseai.md)
-
-A Python research prototype that combines aerial imagery, terrain-response layers and user-reviewed course boundaries to map relative firm/soft tendencies. I built separate fairway, green and rough reference distributions, area-weighted standardized scores, independent Sentinel-2 moisture-consistency checks, and an interactive nine-hole demonstration with PDF yardage-book export.
-
-The quantitative focus is comparison-group design, spatial leakage controls, data provenance and model risk: a segmentation candidate that improved mean IoU was rejected when boundary quality deteriorated. The heatmap is an experimental environmental proxy; physical firmness accuracy has not yet been established.
-
-#### [Golf Courses, Climate, and Water-Use Signals](https://github.com/JaikritBhattacharya/golf-course-water-signals)
-
-An alternative-data study combining evapotranspiration, NOAA weather, land-cover comparisons, and two very different climates to examine golf-course water-demand signals. The analysis treats ET as a useful proxy—not as measured irrigation—and keeps that limitation visible.
-
-### Applied data science
-
-#### [Regression and Time-Series Forecasting](https://github.com/JaikritBhattacharya/regression-time-series-forecasting)
-
-An R project covering transformations, regression diagnostics, model selection, seasonal decomposition, autoregressive models, and forecast intervals.
-
-#### [Environmental Sensor Quality Control](https://github.com/JaikritBhattacharya/environmental-sensor-quality-control)
-
-An R workflow that checks timestamps, sensor state, physical bounds, battery levels, and missingness before the data reaches a model or chart.
-
-#### [Flood-Stage Monitoring](https://github.com/JaikritBhattacharya/flood-stage-monitoring)
-
-An R analysis that joins river-gauge observations to site-specific thresholds, identifies first crossings, and measures major-stage exceedance.
-
-## More projects
-
-- [Climate, emissions, and space-data visualization](https://github.com/JaikritBhattacharya/climate-emissions-visualization)
-- [Quantitative analysis portfolio and full project index](https://github.com/JaikritBhattacharya/quantitative-analysis-portfolio)
-- [Introductory Python course projects](https://github.com/JaikritBhattacharya/intro-python-course-projects)
-
-## How I work
-
-- Check the data before trusting the model.
-- Use comparison groups and independent sources when one dataset is not enough.
-- Keep assumptions, exclusions, and limitations visible.
-- Prefer methods I can explain, test, and audit.
-- Label exploratory results honestly instead of presenting them as causal.
+My [full project index](https://github.com/JaikritBhattacharya/quantitative-analysis-portfolio) includes the presentations, my environmental data science projects in R, and earlier Python coursework.
